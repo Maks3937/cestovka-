@@ -1,80 +1,103 @@
 <!DOCTYPE html>
-<html lang="sk">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Cestovná kancelária</title>
-  <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/normalize.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Cestovná kancelária</title>
 </head>
 <body>
   
-<header class="hlavicka">
 
-<h1 class="hlavicka_logo">Objavuj Svet</h1>
+  <header class="hlavicka">
+    
+    <h1 class="hlavicka__logo" >Objavuj Svet</h1>
 
-<nav class="navigacia">
-        <ul class="navigacia__zoznam">
-        <li class="navigacia__polozka"><a href="navigacia_zoznam">Domov</a></li>
-        <li class="navigacia__polozka"><a href="navigacia_zoznam">Destinácie</a></li>
-        <li class="navigacia__polozka"><a href="navigacia_zoznam">Kontakt</a></li>
-    </ul>
-</nav>
-
-</header>
-
-<section class="hero">
-  <h2 class="hero__nadpis">Objavte krásy sveta s nami</h2>
-  <p class="hero__odstavec">
-  Nezabudnuteľné zážitky na dosah ruky.
-  </p>
-  <a href="#" class="tlacidlo">Preskúmať destinácie</a>
-</section>
+    <nav class="navigacia">
+      <ul class="navigacia__zoznam">
+        <li class="navigacia__polozka" ><a class="navigacia__odkaz" href="#">Domov</a></li>
+        <li class="navigacia__polozka" ><a class="navigacia__odkaz" href="#">Destinácie</a></li>
+        <li class="navigacia__polozka" ><a class="navigacia__odkaz" href="#">Kontakt</a></li>
+      </ul>
+    </nav>
 
 
-<section class="dvovody">
+  </header>
 
-  <h2 class="dvovody__nadpis">Prečo cestovať s nami?</h2>
-
-  <div class="vyhody">
-
-  <div class="vyhoda">
-  <h3 class="dvovody__nazov">Najlepšie ceny</h3>
-  <p class="dvovody__text">Garantujeme najvýhodnejšie ceny na trhu.</p>
-</div>
-
-<div class="vyhoda">
-  <h3 class="dvovody__nazov">Overené destinácie</h3>
-  <p class="dvovody__text">Všetky naše destinácie sú osobne preverené.</p>
-</div>
- 
-<div class="vyhoda">
-  <h3 class="dvovody__nazov">24/7 podpora</h3>
-  <p class="dvovody__text">Sme tu pre vás kedykoľvek. Non-stop.</p>
-</div>
- 
-</div>
-
-</section>
+  <section class="hero">
+    <h2 class="hero__nadpis">Objavte krásy sveta s nami</h2>
+    <p class="hero__odstavec">
+      Nezabudnuteľné zážitky na dosah ruky.
+    </p>
+    <a href="#" class="tlacidlo">Preskúmať destinácie</a>
+  </section>
 
 
 
-Obľúbené destinácie
+  <section class="sekcia">
+    <div class="kontajner">
+      
+      <h2 class="sekcia__nadpis">Prečo cestovať s nami</h2>
+      
+      <div class="vyhody">
+        
+        <div class="vyhoda">
+          <h3 class="vyhoda__nazov">Najlepšie ceny</h3>
+          <p class="vyhoda__text">
+            Garantujeme najvýhodnejšie ceny na trhu.
+          </p>
+        </div>
+        
+        <div class="vyhoda">
+          
+          <h3 class="vyhoda__nazov">Overené destinácie</h3>
+          <p class="vyhoda__text">
+            Všetky naše destinácie sú osobne preverené.
+          </p>
+        </div>
+        
+        <div class="vyhoda">
+          <h3 class="vyhoda__nazov">24/7 podpora</h3>
+          <p class="vyhoda__text">
+            Sme tu pre vás kedykoľvek. Non-stop.
+          </p>
+        </div>
+      </div>
 
-Taliansko
-Rím, Benátky, Florencia. História a umenie.
-Od 399 €
-Zobraziť zájazdy
+      <div class="kontajner">
+        
+        <h2 class="sekcia__nadpis">Obľúbené destinácie</h2>
+        
+        <section class="destinacie">
 
-Grécko
-Santorini, Kréta, Atény. Biele pláže.
-Od 499 €
-Zobraziť zájazdy
+          <div class="destinacia">
+            <h3 class="destinacia_nadpis">Taliansko</h3>
+            <p class="destinacia_text">Rím, Benátky, Florencia. História a umenie.</p>
+            <p class="destinacia_cena">Od 399 €</p>
+            <a class="tlacidlo1" href="">Zobraziť zájazdy</a>
+          </div>
+          
+          <div class="destinacia">
+            <h3 class="destinacia_nadpis">Grécko</h3>
+            <p class="destinacia_text">Santorini, Kréta, Atény. Biele pláže.</p>
+            <p class="destinacia_cena">Od 499 €</p>
+            <a class="tlacidlo1" href="">Zobraziť zájazdy</a>
+          </div>
+          
+          <div class="destinacia">
+            <h3 class="destinacia_nadpis">Španielsko</h3>
+            <p class="destinacia_text">Barcelona, Madrid. Slnko a more.</p>
+            <p class="destinacia_cena">Od 349 €</p>
+            <a class="tlacidlo1" href="">Zobraziť zájazdy</a>
+          </div>
 
-Španielsko
-Barcelona, Madrid. Slnko a more.
-Od 349 €
-Zobraziť zájazdy
+        </div>
+
+      </section>
+      
+    </div>
+  </section>
 
 O nás
 Sme rodinná cestovná kancelária s 15-ročnou tradíciou.
@@ -85,5 +108,6 @@ Email: info@objavujsvet.sk
 
 © 2026 Objavuj Svet
 
+  
 </body>
 </html>

@@ -1,3 +1,9 @@
+/* ==================== IMPORT FONTOV ==================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+/* ==================== CSS PREMENNÉ ==================== */
+
 :root {
   /* Farby */
   --primarna: #2563eb;
@@ -8,32 +14,27 @@
   --pozadie-biela: #ffffff;
   --pozadie-svetla: #f9fafb;
 
-  --font-nadpesy: "Montserrat", sans-serif;
-  --font-body: "Open Sans", sans-serif;
 
---medzera-s: 1rem;
---medzera-m: 1.5rem;
---medzera-i: 2rem;
---medzera-x: 3rem;
+  --font-nadpisy: 'Montserrat', sans-serif;
+  --font-body: 'Open Sans', sans-serif;
+
+  --medzera-s: 1rem;
+  --medzera-m: 1.5rem;
+  --medzera-l: 2rem;
+  --medzera-x: 3rem;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
-
-@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
-
-
-
 body{
-    font-size: 1rem;
-    font-family:var(--font-body) ;
-    background-color: var(--pozadie-biela);
-    color: var(--text-tmavy);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  background-color: var(--pozadie-biela);
+  color: var(--text-tmavy);
 }
 
 ul{
   list-style: none;
-  margin: 0;
   padding: 0;
+  margin: 0;
 }
 
 a{
@@ -42,9 +43,18 @@ a{
 }
 
 h1,h2,h3{
-  font-family: var(--font-nadpesy);
-  margin: 0px;
+  font-family: var(--font-nadpisy);
+  margin: 0;
 }
+
+.kontajner{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--medzera-s);
+}
+
+
+/* ==================== HLAVIČKA ==================== */
 
 .hlavicka{
   background-color: var(--primarna);
@@ -53,42 +63,41 @@ h1,h2,h3{
   flex-direction: column;
   align-items: center;
   gap: 1rem;
+  padding: var(--medzera-m) 0;
 }
 
+/* ==================== NAVIGÁCIA ==================== */
 
+.navigacia{
+  margin: var(--medzera-m);
+}
 
-
-.navigacia_zoznam{
+.navigacia__zoznam{
   display: flex;
   flex-direction: column;
   align-items: center;
   gap: var(--medzera-m);
 }
 
-.navigacia_odkaz{
-font-weight: 600;
-padding: 5rem var(--medzera-m);
-border-radius: 4px;
-transition: background-color 0.3s;
+.navigacia__odkaz{
+  font-weight: 600;
+  padding: .5rem var(--medzera-m);
+  border-radius: 4px;
+  transition: background-color 0.3s;
 }
 
-.navigacia_odkaz:hover{
-  color: #f97316;
+.navigacia__odkaz:hover{
+  background-color: var(--primarna-tmava);
+
 }
-
-
-
-
+/*=========================HERO SEKCIA
+=========================*/
 
 .hero{
-  background: linear-gradient(135deg, var(--primarna), var(--primarna-tmava));
-  display: flex;
-  flex-direction: column;
-  align-items: center;
+  background: linear-gradient(135deg, var(--primarna), var(--primarna-tmava)) ;
+  text-align: center;
   color: var(--pozadie-biela);
-  padding: 3rem;
-  gap: var(--medzera-m);
-
+  padding: var(--medzera-x) 0;
 }
 
 .hero__nadpis{
@@ -98,9 +107,8 @@ transition: background-color 0.3s;
 
 .hero__odstavec{
   font-size: 1.125rem;
-  margin-bottom: var(--medzera-i);
+  margin-bottom: var(--medzera-l);
 }
-
 
 .tlacidlo{
   background-color: var(--akcent);
@@ -111,28 +119,79 @@ transition: background-color 0.3s;
 }
 
 .tlacidlo:hover{
-  background-color: var(--akcent);
+  background-color: #ea580c;
+
 }
 
 
+/*=========================HERO VYHODY
+=========================*/
 
-
-
-.dvovody{
+.sekcia{
   background-color: var(--pozadie-svetla);
+  padding: var(--medzera-x) 0;
 }
 
-.dvovody__nadpis{
+.sekcia__nadpis{
   text-align: center;
+  padding-bottom: var(--medzera-x);
 }
+
 
 .vyhody{
-display: grid;
-grid-template-columns: 1fr ;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--medzera-m);
 }
 
 .vyhoda{
-background-color: var(--pozadie-biela);
-padding: var(--medzera-m);
-box-shadow: 0 2px 8px rgb(0, 0, 0, 0.1);
+  background-color: var(--pozadie-biela)  ;
+  padding: var(--medzera-m);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.vyhoda:hover{
+  transform: translateY(-4px);
+}
+
+.vyhoda__nazov{
+  color: var(--primarna);
+  
+}
+
+.vyhoda__text{
+  color: var(--text-stredny);
+}
+
+
+.destinacie{
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--medzera-m);
+}
+
+.destinacia{
+  background-color: var(--pozadie-biela)  ;
+  padding: var(--medzera-m);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.destinacia_cena{
+  color: var(--akcent);
+  margin: var(--medzera-m);
+}
+
+.destinacia_text{
+  color: var(--text-stredny);
+}
+
+.tlacidlo1{
+  background-color: var(--akcent);
+  padding: .75rem var(--medzera-m);
+  border-radius: 6px;
+  font-weight: 600;
+  transition: all 0.3s;
+  color: #ffffff;
 }
